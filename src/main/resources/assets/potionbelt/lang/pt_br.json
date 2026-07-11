@@ -1,0 +1,7 @@
+{
+  "item.potionbelt.alchemists_belt":"Cinto de Alquimista","item.potionbelt.master_alchemists_belt":"Cinto de Mestre Alquimista","item.potionbelt.grandmaster_alchemists_belt":"Cinto Supremo de Alquimia",
+  "block.potionbelt.advanced_alchemy_bench":"Bancada de Alquimia Avançada","itemGroup.potionbelt":"Potion Belt","container.potionbelt.advanced_alchemy_bench":"Bancada de Alquimia Avançada",
+  "tooltip.potionbelt.tier":"Tier: %s","tooltip.potionbelt.tier.basic":"Básico","tooltip.potionbelt.tier.master":"Mestre","tooltip.potionbelt.tier.grandmaster":"Supremo","tooltip.potionbelt.capacity":"Capacidade: %s","tooltip.potionbelt.slot":"%s. %s","tooltip.potionbelt.empty":"Vazio",
+  "key.categories.potionbelt":"Potion Belt","key.potionbelt.use_slot_1":"Usar poção do cinto — Slot 1","key.potionbelt.use_slot_2":"Usar poção do cinto — Slot 2","key.potionbelt.use_slot_3":"Usar poção do cinto — Slot 3","key.potionbelt.use_slot_4":"Usar poção do cinto — Slot 4","key.potionbelt.use_slot_5":"Usar poção do cinto — Slot 5",
+  "enchantment.potionbelt.magic_gulp":"Gula Mágica"
+}

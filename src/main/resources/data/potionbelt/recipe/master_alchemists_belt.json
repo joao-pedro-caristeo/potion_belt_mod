@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","pattern":["IBI","PAP","IGI"],"key":{"I":"minecraft:iron_ingot","B":"minecraft:blaze_powder","P":"minecraft:copper_ingot","A":"potionbelt:alchemists_belt","G":"minecraft:glass_bottle"},"result":{"id":"potionbelt:master_alchemists_belt","count":1}}
