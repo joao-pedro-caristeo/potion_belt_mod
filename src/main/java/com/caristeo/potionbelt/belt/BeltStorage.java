@@ -20,7 +20,7 @@ public final class BeltStorage {
 
     public static boolean set(ItemStack belt, int slot, ItemStack potion) {
         if (!(belt.getItem() instanceof AbstractPotionBeltItem item) || (!potion.isEmpty() && !isAllowed(potion))) return false;
-        belt.set(ModDataComponents.BELT_CONTENTS.get(), contents(belt).with(slot, potion, item.tier().capacity()));
+        belt.set(ModDataComponents.BELT_CONTENTS.get(), contents(belt).with(slot, potion, item.tier()));
         return true;
     }
 }

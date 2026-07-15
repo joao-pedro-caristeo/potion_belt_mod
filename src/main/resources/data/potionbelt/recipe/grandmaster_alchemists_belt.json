@@ -1,1 +1,20 @@
-{"type":"minecraft:crafting_shaped","category":"equipment","pattern":["GSG","RMR","GBG"],"key":{"G":"minecraft:gold_ingot","S":"minecraft:netherite_scrap","R":"minecraft:blaze_rod","M":"potionbelt:master_alchemists_belt","B":"minecraft:glass_bottle"},"result":{"id":"potionbelt:grandmaster_alchemists_belt","count":1}}
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GSG",
+    "RMR",
+    "GBG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "S": { "item": "minecraft:netherite_scrap" },
+    "R": { "item": "minecraft:blaze_rod" },
+    "M": { "item": "potionbelt:master_alchemists_belt" },
+    "B": { "item": "minecraft:glass_bottle" }
+  },
+  "result": {
+    "id": "potionbelt:grandmaster_alchemists_belt",
+    "count": 1
+  }
+}

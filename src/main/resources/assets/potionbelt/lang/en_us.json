@@ -1,7 +1,13 @@
 {
   "item.potionbelt.alchemists_belt":"Alchemist's Belt","item.potionbelt.master_alchemists_belt":"Master Alchemist's Belt","item.potionbelt.grandmaster_alchemists_belt":"Grandmaster Alchemist's Belt",
   "block.potionbelt.advanced_alchemy_bench":"Advanced Alchemy Bench","itemGroup.potionbelt":"Potion Belt","container.potionbelt.advanced_alchemy_bench":"Advanced Alchemy Bench",
-  "tooltip.potionbelt.tier":"Tier: %s","tooltip.potionbelt.tier.basic":"Basic","tooltip.potionbelt.tier.master":"Master","tooltip.potionbelt.tier.grandmaster":"Grandmaster","tooltip.potionbelt.capacity":"Capacity: %s","tooltip.potionbelt.slot":"%s. %s","tooltip.potionbelt.empty":"Empty",
+  "tooltip.potionbelt.tier":"Tier: %s","tooltip.potionbelt.tier.basic":"Basic","tooltip.potionbelt.tier.master":"Master","tooltip.potionbelt.tier.grandmaster":"Grandmaster","tooltip.potionbelt.capacity":"Slots: %s","tooltip.potionbelt.stack_size":"Potions per slot: %s","tooltip.potionbelt.potion_count":"%s ×%s","tooltip.potionbelt.slot":"%s. %s","tooltip.potionbelt.empty":"Empty",
   "key.categories.potionbelt":"Potion Belt","key.potionbelt.use_slot_1":"Use belt potion — Slot 1","key.potionbelt.use_slot_2":"Use belt potion — Slot 2","key.potionbelt.use_slot_3":"Use belt potion — Slot 3","key.potionbelt.use_slot_4":"Use belt potion — Slot 4","key.potionbelt.use_slot_5":"Use belt potion — Slot 5",
-  "enchantment.potionbelt.magic_gulp":"Magic Gulp"
+  "enchantment.potionbelt.magic_gulp":"Magic Gulp",
+  "enchantment.potionbelt.magic_gulp.description.1":"Reduces Potion Belt drinking time by 20%.",
+  "enchantment.potionbelt.magic_gulp.description.2":"Reduces Potion Belt drinking time by 40%.",
+  "enchantment.potionbelt.magic_gulp.description.3":"Reduces Potion Belt drinking time by 60%.",
+  "gui.potionbelt.insert_belt":"Insert a Potion Belt",
+  "gui.potionbelt.requires_higher_tier":"Requires a higher-tier belt",
+  "gui.potionbelt.potion_slot":"Potion Slot %s"
 }
