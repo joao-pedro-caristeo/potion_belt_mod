@@ -1,1 +1,18 @@
-{"type":"minecraft:crafting_shaped","category":"equipment","pattern":["LSL","LGL"," L "],"key":{"L":"minecraft:leather","S":"minecraft:string","G":"minecraft:glass_bottle"},"result":{"id":"potionbelt:alchemists_belt","count":1}}
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LSL",
+    "LGL",
+    " L "
+  ],
+  "key": {
+    "L": { "item": "minecraft:leather" },
+    "S": { "item": "minecraft:string" },
+    "G": { "item": "minecraft:glass_bottle" }
+  },
+  "result": {
+    "id": "potionbelt:alchemists_belt",
+    "count": 1
+  }
+}

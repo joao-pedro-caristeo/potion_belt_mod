@@ -1,1 +1,8 @@
-{"variants":{"":{"model":"potionbelt:block/advanced_alchemy_bench"}}}
+{
+  "variants": {
+    "facing=north": { "model": "potionbelt:block/advanced_alchemy_bench" },
+    "facing=east":  { "model": "potionbelt:block/advanced_alchemy_bench", "y": 90 },
+    "facing=south": { "model": "potionbelt:block/advanced_alchemy_bench", "y": 180 },
+    "facing=west":  { "model": "potionbelt:block/advanced_alchemy_bench", "y": 270 }
+  }
+}

@@ -1,1 +1,19 @@
-{"type":"minecraft:crafting_shaped","category":"misc","pattern":["CBC","STS","SSS"],"key":{"C":"minecraft:copper_ingot","B":"minecraft:brewing_stand","S":"minecraft:stone","T":"minecraft:crafting_table"},"result":{"id":"potionbelt:advanced_alchemy_bench","count":1}}
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CBC",
+    "STS",
+    "SSS"
+  ],
+  "key": {
+    "C": { "item": "minecraft:copper_ingot" },
+    "B": { "item": "minecraft:brewing_stand" },
+    "S": { "item": "minecraft:stone" },
+    "T": { "item": "minecraft:crafting_table" }
+  },
+  "result": {
+    "id": "potionbelt:advanced_alchemy_bench",
+    "count": 1
+  }
+}

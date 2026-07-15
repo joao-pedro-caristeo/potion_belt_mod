@@ -1,163 +1,274 @@
-# Potion Belt
+# 🧪 Potion Belt
 
-**Potion Belt is a community-focused Minecraft mod created by The Steel Soul.**
-
-This project was made for the Minecraft modding community. If you enjoy the idea and want to help develop, improve, fix, translate, balance, or expand the mod, feel free to grab the code and contribute.
-
-Potion Belt was inspired by the quality, attention to detail, and community-driven spirit of Iron's Spells 'n Spellbooks. The goal is not to reinvent Minecraft's potion system, but to make alchemy more practical, rewarding, and enjoyable while keeping the experience as vanilla-friendly as possible.
-
-Ideas, pull requests, bug reports, translations, compatibility improvements, and new alchemy mechanics are always welcome.
+Um mod NeoForge para Minecraft 1.21.1 que adiciona **três cinturões alquímicos de progressão**, uma bancada alquímica avançada e um sistema sofisticado de armazenamento e consumo de poções. Compatível com **Curios API**.
 
 ---
 
-## About Potion Belt
+## 📋 Requisitos
 
-Potion Belt is a NeoForge mod for Minecraft Java 1.21.1 that introduces wearable alchemy belts designed to make potions easier and more practical to use during exploration, combat, and everyday gameplay.
+- **Minecraft**: Java Edition 1.21.1
+- **NeoForge**: 21.1.235 ou mais recente (linha 21.1)
+- **Java**: 21 ou superior
+- **Curios API**: 9.5.1+1.21.1
 
-The mod adds three Curios-compatible potion belts, an Advanced Alchemy Bench, five configurable quick-use keys, and a server-authoritative potion storage and consumption system.
-
-The main idea is simple:
-
-**Potions should be useful without forcing players to fill their entire hotbar with bottles.**
-
----
-
-## Requirements
-
-* Minecraft Java 1.21.1
-* NeoForge 21.1.235 or newer in the 21.1 line
-* Java 21
-* Curios API 9.5.1+1.21.1
-
-Currently, only Minecraft **1.21.1** is supported.
+⚠️ **Apenas 1.21.1 é suportado.** Licença: All Rights Reserved
 
 ---
 
-## Alchemy Belts
+## ✨ Características Principais
 
-Potion Belt introduces three tiers of wearable belts:
+### 🎒 **Três Cinturões de Progressão**
 
-* **Alchemist's Belt** — stores up to 3 potions.
-* **Master Alchemist's Belt** — stores up to 4 potions.
-* **Grandmaster Alchemist's Belt** — stores up to 5 potions.
+O mod oferece uma progressão de cinturões, cada um com mais espaço para armazenar poções:
 
-Belts are equipped in the Curios `belt` slot.
+| Cinturão | Slots | Capacidade por Slot | Encontrado/Craftado |
+|----------|-------|-------------------|------------------|
+| **Alchemist's Belt** | 3 | 4 poções | Craftado |
+| **Master Alchemist's Belt** | 4 | 8 poções | Craftado (requer Alchemist's Belt) |
+| **Grandmaster Alchemist's Belt** | 5 | 16 poções | Craftado (requer Master Alchemist's Belt) |
 
-Each potion slot is linked to a configurable quick-use key, allowing players to drink stored potions without moving them into the hotbar.
+### 🏗️ **Advanced Alchemy Bench**
 
----
+Uma bancada especial para gerenciar as poções nos cinturões. Coloque um cinturão nela para editar e adicionar poções aos slots.
 
-## Using the Belt
+### ✨ **Encantamento Magic Gulp**
 
-Place your potion belt inside the **Advanced Alchemy Bench**.
+Aplicável em **armaduras de peito** (chest armor), aumenta a velocidade de consumo das poções:
+- **Nível I**: -20% de tempo
+- **Nível II**: -40% de tempo
+- **Nível III**: -60% de tempo
 
-The bench allows you to configure the potions stored in each available belt slot.
+Encontrado em estruturas como Strongholds, Bibliotecas de Aldeias, e Câmaras de Julgamento.
 
-Insert one potion into an enabled numbered slot. Changes are immediately written to the belt's internal data component.
+### ⌨️ **Teclas de Atalho Configuráveis**
 
-Equip the configured belt in your Curios `belt` slot.
+Use as teclas padrão **Z, X, C, V, B** para beber poções rapidamente sem abrir inventário. Todas podem ser customizadas nas configurações de controle.
 
-The default potion keys are:
+### 🎨 **HUD Configurável**
 
-* `Z`
-* `X`
-* `C`
-* `V`
-* `B`
-
-All keys can be changed in Minecraft's **Controls** menu.
-
-Pressing the corresponding key starts drinking the potion stored in that belt slot.
-
-Once the drinking animation and use duration are completed, the potion effect is applied and an empty glass bottle is returned to the player.
-
----
-
-## Server-Authoritative Potion System
-
-Potion Belt was designed with multiplayer and dedicated servers in mind.
-
-The client never decides which potion is consumed.
-
-When a quick-use key is pressed, the client sends only the requested belt slot index.
-
-The server then:
-
-1. Finds the equipped potion belt.
-2. Validates the belt tier.
-3. Checks whether the requested slot exists.
-4. Validates the stored potion.
-5. Checks the activation cooldown.
-6. Starts the potion use timer.
-7. Revalidates the belt and potion when the timer completes.
-8. Applies the potion effects.
-9. Consumes the potion.
-10. Returns a glass bottle.
-
-This prevents the client from directly requesting potion effects and keeps belt usage authoritative on the server.
+Mostra em tempo real:
+- Cada slot do cinturão equipado
+- Quantidade de poções em cada slot
+- Tecla de atalho correspondente
+- Status visual e animações
 
 ---
 
-## Modded Potion Compatibility
+## 📖 Como Usar
 
-Other mods can add compatible drinkable items using the following item tag:
+### 1️⃣ **Craftando o Alchemist's Belt**
 
-`potionbelt:belt_potions`
+**Receita (Crafting Table):**
+```
+L S L
+L G L
+  L
+```
 
-Vanilla `minecraft:potion` is included by default.
+**Materiais:**
+- **L** = Couro (Leather) x5
+- **S** = Barbante (String) x1
+- **G** = Frasco de Vidro (Glass Bottle) x1
 
-The following items are intentionally excluded by default:
-
-* Splash Potions
-* Lingering Potions
-* Milk
-* Honey
-* Food
-* Empty Bottles
-
-The goal is to keep the belt focused specifically on **drinkable alchemy items**.
-
-Mod developers can use the item tag to make their own potion-like items compatible with Potion Belt.
+**Resultado:** 1x Alchemist's Belt (3 slots)
 
 ---
 
-## Configuration
+### 2️⃣ **Craftando o Master Alchemist's Belt**
 
-Potion Belt includes common and client configuration options.
+**Receita (Crafting Table):**
+```
+I B I
+P A P
+I G I
+```
 
-### Common Configuration
+**Materiais:**
+- **I** = Lingote de Ferro (Iron Ingot) x4
+- **B** = Pó de Blaze (Blaze Powder) x1
+- **P** = Lingote de Cobre (Copper Ingot) x2
+- **A** = Alchemist's Belt x1 ⭐ (do passo anterior)
+- **G** = Frasco de Vidro (Glass Bottle) x1
 
-Server and gameplay configuration includes:
-
-* Particle behavior
-* Potion duration multiplier
-* Tag-based modded potion support
-* Belt activation cooldown
-* Potion use while sprinting
-* Potion use during combat
-
-### Client Configuration
-
-Client-side configuration includes:
-
-* HUD visibility
-* HUD side
-* HUD scale
-* Quick-use key labels
-* Empty belt slots
-* Local particle count
+**Resultado:** 1x Master Alchemist's Belt (4 slots)
 
 ---
+
+### 3️⃣ **Craftando o Grandmaster Alchemist's Belt**
+
+**Receita (Crafting Table):**
+```
+G S G
+R M R
+G B G
+```
+
+**Materiais:**
+- **G** = Lingote de Ouro (Gold Ingot) x4
+- **S** = Sucata de Netherite (Netherite Scrap) x1
+- **R** = Vara de Blaze (Blaze Rod) x2
+- **M** = Master Alchemist's Belt x1 ⭐ (do passo anterior)
+- **B** = Frasco de Vidro (Glass Bottle) x1
+
+**Resultado:** 1x Grandmaster Alchemist's Belt (5 slots)
+
+---
+
+### 4️⃣ **Craftando a Advanced Alchemy Bench**
+
+**Receita (Crafting Table):**
+```
+C B C
+S T S
+S S S
+```
+
+**Materiais:**
+- **C** = Lingote de Cobre (Copper Ingot) x2
+- **B** = Suporte de Fermentação (Brewing Stand) x1
+- **S** = Pedra (Stone) x6
+- **T** = Mesa de Trabalho (Crafting Table) x1
+
+**Resultado:** 1x Advanced Alchemy Bench (bloco)
+
+---
+
+### 🔧 **Como Usar os Cinturões**
+
+1. **Equipar o Cinturão:**
+   - Abra o inventário
+   - Equipe o cinturão no slot de "belt" (do mod Curios)
+   - O HUD aparecerá ao lado da hotbar
+
+2. **Adicionar Poções:**
+   - Coloque o cinturão na **Advanced Alchemy Bench**
+   - Clique com botão direito
+   - Adicione poções aos slots disponíveis
+   - Feche e o cinturão será atualizado automaticamente
+
+3. **Beber Poções:**
+   - Pressione **Z, X, C, V ou B** (correspondente ao slot)
+   - A poção será consumida imediatamente
+   - Uma garrafa vazia será retornada (se houver espaço)
+   - Cooldown padrão: configurable
+
+---
+
+### ⚡ **Usando o Magic Gulp**
+
+1. **Encontrar o Livro de Encantamento:**
+   - Procure em estruturas: Strongholds, Aldeias (Templos), Câmaras de Julgamento
+   - Ou use criativo para adicionar `Magic Gulp` manualmente
+
+2. **Encantar a Armadura:**
+   - Leve o livro e a armadura de peito a uma **Bancada de Encantamentos**
+   - Aplique o encantamento Magic Gulp (níveis I, II ou III)
+
+3. **Efeito:**
+   - Reduz o tempo de consumo das poções do cinturão equipado
+   - Quanto maior o nível, mais rápido
+
+---
+
+## ⚙️ Configurações
+
+### Common Config (`potionbelt-common.toml`)
+
+- `duration_multiplier`: Multiplicador de duração das poções
+- `activation_cooldown`: Tempo de espera entre consumos (em ticks)
+- `enable_sprinting`: Permitir beber enquanto corre
+- `combat_policy`: Política de combate (restrições)
+- `magic_gulp_loot_chance`: Chance de encontrar Magic Gulp em estruturas
+
+### Client Config (`potionbelt-client.toml`)
+
+- `hud_visible`: Mostrar/ocultar HUD
+- `hud_side`: Lado da tela (left/right)
+- `hud_scale`: Tamanho do HUD
+- `show_empty_slots`: Mostrar slots vazios
+- `particle_count`: Quantidade de partículas
+
+---
+
+## 🎮 Controles Padrão
+
+| Tecla | Slot | Função |
+|-------|------|---------|
+| **Z** | 1 | Beber poção do slot 1 |
+| **X** | 2 | Beber poção do slot 2 |
+| **C** | 3 | Beber poção do slot 3 |
+| **V** | 4 | Beber poção do slot 4 |
+| **B** | 5 | Beber poção do slot 5 |
+
+Todas as teclas podem ser customizadas em **Configurações → Controles**.
+
+---
+
+## 🔌 Compatibilidade
+
+### Mods Suportados
+
+- **Curios API**: Obrigatório (slot de cinturão)
+- **Poções Modded**: Qualquer poção com a tag `potionbelt:belt_potions`
+
+### Poções Excluídas por Padrão
+
+- Poções Splash
+- Poções Lingering
+- Leite
+- Mel
+- Comida
+- Garrafas vazias
+
+---
+
+## 📋 Checklist de Progressão
+
+- [ ] Coletar couro, barbante e frascos de vidro
+- [ ] Craftar o **Alchemist's Belt** (3 slots)
+- [ ] Coletar ferro, pó de blaze e cobre
+- [ ] Craftar o **Master Alchemist's Belt** (4 slots)
+- [ ] Coletar ouro, nether scrap e varas de blaze
+- [ ] Craftar o **Grandmaster Alchemist's Belt** (5 slots)
+- [ ] Craftar a **Advanced Alchemy Bench**
+- [ ] Encontrar livros de **Magic Gulp** em estruturas
+- [ ] Encantar armadura de peito com Magic Gulp
+- [ ] Equipar cinturão no slot de Curios
+- [ ] Adicionar poções à bancada
+- [ ] Usar as teclas Z, X, C, V, B para beber rapidamente
+
+---
+
+## 🧪 Testes e Validação de Loot
+
+### Validação Manual de Loot
+
+Com cheats ativados, execute estes comandos para testar as tabelas de loot modificadas pelo Potion Belt. Os drops vanilla permanecem em todos os resultados.
+
+```mcfunction
+/loot give @s loot minecraft:chests/village/village_temple
+/loot give @s loot minecraft:chests/stronghold_library
+/loot give @s loot minecraft:chests/trial_chambers/reward
+/loot give @s loot minecraft:chests/trial_chambers/reward_ominous
+/loot give @s loot minecraft:chests/woodland_mansion
+/loot give @s loot minecraft:chests/ancient_city
+```
+
+### Teste de Encantamento Magic Gulp
+
+Para verificar a velocidade de consumo:
+
+1. Equipe uma armadura de peito com **Magic Gulp**
+2. Beba uma poção normal (32 ticks) do cinturão
+3. Tempos esperados com multiplicador padrão:
+   - Sem Magic Gulp: **32 ticks**
+   - Magic Gulp I: **26 ticks** (-20%)
+   - Magic Gulp II: **20 ticks** (-40%)
+   - Magic Gulp III: **13 ticks** (-60%)
 
 ## Development
 
-Potion Belt is open to community contributions.
-
-If you want to experiment with the code, fix bugs, improve compatibility, create integrations, or develop new vanilla-friendly alchemy mechanics, feel free to work with the project.
-
-Set `JAVA_HOME` to **JDK 21**.
-
-Available Gradle tasks:
+Set `JAVA_HOME` to JDK 21, then run:
 
 ```bash
 ./gradlew runClient
@@ -167,107 +278,20 @@ Available Gradle tasks:
 ./gradlew build
 ```
 
----
+The pixel-art GUI, belt icons, and alchemy-bench material textures are reproducible without third-party Python packages:
 
-## Technical Architecture
+```bash
+python3 tools/generate_visual_assets.py
+```
 
-Potion Belt uses an immutable `BeltContents` custom data component.
+The immutable `BeltContents` custom data component uses disk and network codecs and defensively copies every `ItemStack`. Capacity comes from `BeltTier`, never serialized data. `UseBeltPotionPayload` contains one byte (the requested index), while `BeltUseManager` owns server state and completion checks. `BeltFinder` is the only Curios inventory lookup boundary. Add a tier by extending `BeltTier`, registering an `AbstractPotionBeltItem`, adding Curios/mod tags, models, recipes, and translations.
 
-The component provides disk and network codecs and defensively copies every `ItemStack`.
+Code is separated into `belt`, `block`, `menu`, `network`, `client`, `config`, and `registry` packages. Enchantments in 1.21.1 are data-driven and should not be registered as Java objects.
 
-Belt capacity is determined exclusively by `BeltTier`.
+## Known limitations
 
-Serialized data is never trusted to define belt capacity.
-
-`UseBeltPotionPayload` contains only one byte representing the requested potion slot index.
-
-Server-side potion usage is managed by `BeltUseManager`, which owns active use state, timers, validation, and completion checks.
-
-`BeltFinder` is the only Curios inventory lookup boundary used by the belt system.
-
-The project is organized into the following packages:
-
-* `belt`
-* `block`
-* `menu`
-* `network`
-* `client`
-* `config`
-* `registry`
-
-Enchantments in Minecraft 1.21.1 are data-driven and should not be registered as Java objects.
-
----
-
-## Adding a New Belt Tier
-
-To introduce a new potion belt tier:
-
-1. Extend `BeltTier`.
-2. Register a new `AbstractPotionBeltItem`.
-3. Add the appropriate Curios tags.
-4. Add Potion Belt item tags.
-5. Create item models.
-6. Add crafting recipes.
-7. Add translations.
-
-Belt capacity must always come from the registered `BeltTier`.
-
----
-
-## Known Limitations
-
-Potion Belt is still under active development.
-
-The current development snapshot does not yet include:
-
-* Magic Gulp duration hook
-* Belt body renderer
-* Complete HUD overlay
-* Component-preserving upgrade serializer
-* Full GameTest suite
-
-The current server timer preserves belt contents when potion usage is cancelled or the belt is removed.
-
-However, the system does not currently render a temporary potion in the player's hand while drinking from the belt.
-
-These systems are planned for future development and must be completed before a stable production release.
-
----
-
-## Contributing
-
-Potion Belt exists for the Minecraft modding community.
-
-If you want to help, you can contribute through:
-
-* Bug fixes
-* Performance improvements
-* Code reviews
-* Mod compatibility
-* Translations
-* Pixel art
-* Animations
-* Balancing
-* Documentation
-* New vanilla-friendly alchemy mechanics
-
-Feel free to explore the code, experiment, and submit improvements.
-
-The goal is to build a polished potion system together with the community while keeping Potion Belt simple, useful, and faithful to Minecraft's gameplay philosophy.
-
----
+This development snapshot does not yet include the belt body renderer, component-preserving upgrade serializer, or full GameTest suite. The current server timer preserves belt contents on cancellation/removal but does not render a temporary potion in the player's hand. These items must be completed before a production release.
 
 ## Credits
 
-**Potion Belt was created and developed by The Steel Soul.**
-
-Inspired by the quality, attention to detail, and community-driven spirit of Iron's Spells 'n Spellbooks and the wider Minecraft modding community.
-
-Built using NeoForge and Curios.
-
-Temporary pixel-art assets are original AI-assisted project assets.
-
----
-
-**Created by The Steel Soul.**
+Developed for the Potion Belt project using NeoForge and Curios. Temporary pixel-art assets are original AI-assisted project assets.

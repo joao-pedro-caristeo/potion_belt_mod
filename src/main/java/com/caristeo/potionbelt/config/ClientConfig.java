@@ -12,7 +12,7 @@ public final class ClientConfig {
     static {
         ModConfigSpec.Builder b = new ModConfigSpec.Builder();
         SHOW_HUD = b.define("showHud", true);
-        HUD_SIDE = b.defineEnum("hudSide", HudSide.RIGHT);
+        HUD_SIDE = b.defineEnum("hudSide", HudSide.LEFT);
         HUD_SCALE = b.defineInRange("hudScale", 1.0, 0.5, 2.0);
         SHOW_KEYS = b.define("showKeyNames", true);
         SHOW_EMPTY = b.define("showEmptySlots", true);

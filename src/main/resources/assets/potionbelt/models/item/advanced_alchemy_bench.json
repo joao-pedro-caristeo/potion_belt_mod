@@ -1,1 +1,3 @@
-{"parent":"potionbelt:block/advanced_alchemy_bench"}
+{
+  "parent": "potionbelt:block/advanced_alchemy_bench"
+}

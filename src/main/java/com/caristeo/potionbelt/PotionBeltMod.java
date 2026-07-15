@@ -5,6 +5,7 @@ import com.caristeo.potionbelt.registry.ModDataComponents;
 import com.caristeo.potionbelt.registry.ModItems;
 import com.caristeo.potionbelt.registry.ModMenus;
 import com.caristeo.potionbelt.registry.ModTabs;
+import com.caristeo.potionbelt.registry.ModLootModifiers;
 import com.caristeo.potionbelt.network.ModPayloads;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
@@ -22,6 +23,7 @@ public final class PotionBeltMod {
         ModBlocks.BLOCK_ITEMS.register(modBus);
         ModMenus.MENUS.register(modBus);
         ModTabs.TABS.register(modBus);
+        ModLootModifiers.SERIALIZERS.register(modBus);
         modBus.addListener(ModPayloads::register);
         container.registerConfig(ModConfig.Type.COMMON, com.caristeo.potionbelt.config.CommonConfig.SPEC);
         container.registerConfig(ModConfig.Type.CLIENT, com.caristeo.potionbelt.config.ClientConfig.SPEC);
